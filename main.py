@@ -35,15 +35,15 @@ VARIANTS = (
     "the chair with wheels.",
 )
 
-# Winning frame, final: blame, physical evidence, reviewer update.
-# "yet" turns the hair tie into courtroom evidence, "Update: still
-# innocent" is the Yelp habit doing callback work instead of a
-# redundant star count, and the last sentence is the dog's airtight
-# alibi with no gloss after it.
+# Cold-judge promotion: the shower-drain final scored 74% and lost
+# head-to-head to the meatball variant (79%, margin 3 over the old
+# entry). The dog's voice carries it: a command obeyed, a five-second
+# rule that excludes the floor's rightful owner, and a closing claim
+# of territory with no gloss after it. Promoted verbatim.
 ENTRY = (
-    "★★☆☆☆ Priya blames my fur for the shower drain, yet the hair in "
-    "there is wearing her black hair tie. Update: still innocent. "
-    "I don't own hair ties, Priya."
+    "★★☆☆☆ Marcus drops a meatball, yells 'leave it,' then eats it "
+    "himself under a five-second rule I apparently don't qualify for. "
+    "Two stars. The floor was mine first."
 )
 
 

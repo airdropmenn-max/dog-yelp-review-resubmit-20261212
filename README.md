@@ -10,6 +10,6 @@ Entry for the make.fun bounty
 The program (`main.py`, Python standard library only) writes one line
 to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (or `/output`):
 
-> ★★☆☆☆ Priya blames my fur for the shower drain, yet the hair in there is wearing her black hair tie. Update: still innocent. I don't own hair ties, Priya.
+> ★★☆☆☆ Marcus drops a meatball, yells 'leave it,' then eats it himself under a five-second rule I apparently don't qualify for. Two stars. The floor was mine first.
 
-154 characters, no trailing newline.
+163 characters, no trailing newline.
